@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Petar · Thú cưng sống trên taskbar</title>
+    <meta
+      name="description"
+      content="Thú cưng pixel cho Windows. Petar nhắc bạn nghỉ mắt, đứng dậy, uống nước, đếm giờ tập trung và giữ việc cần làm. Miễn phí."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:title" content="Petar · Thú cưng sống trên taskbar" />
+    <meta property="og:description" content="Mười con vật pixel nhắc bạn nghỉ ngơi. Miễn phí cho Windows 10 và 11." />
+    <meta property="og:image" content="https://hoangtrieuvn39.github.io/petar/hinh/chia-se.png" />
+    <link rel="icon" type="image/png" href="hinh/paw.png" />
+    <link rel="stylesheet" href="phong/phong.css" />
+    <link rel="stylesheet" href="trang.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap">
+        <p class="brand"><span class="paw"></span> Petar</p>
+        <h1>Thú cưng sống trên taskbar</h1>
+        <p class="lead">
+          Nó đi lại, ngủ gật và đuổi theo con trỏ chuột. Tới giờ, nó nhắc bạn nghỉ mắt, đứng dậy và uống nước.
+        </p>
+        <a class="download" href="https://github.com/hoangtrieuVN39/petar/releases/latest/download/Petar-setup.exe">
+          Tải cho Windows
+        </a>
+        <p class="note">Miễn phí, chạy trên Windows 10 và 11. Lần cài đầu có <a href="#cai">một cảnh báo cần bấm qua</a>.</p>
+      </div>
+      <div class="stage">
+        <div class="wrap">
+          <div class="acts" role="group" aria-label="Xem động tác">
+            <button data-act="sit" aria-pressed="true">Ngồi</button>
+            <button data-act="walk" aria-pressed="false">Đi</button>
+            <button data-act="work" aria-pressed="false">Gõ laptop</button>
+            <button data-act="purr" aria-pressed="false">Được vuốt</button>
+            <button data-act="jump" aria-pressed="false">Mừng</button>
+            <button data-act="sleep" aria-pressed="false">Ngủ</button>
+          </div>
+          <ul class="pets" tabindex="0" aria-label="Mười nhân vật"></ul>
+        </div>
+        <div class="taskbar" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="feature">
+        <div>
+          <h2>Nhắc bạn nghỉ, kể cả khi đang mải làm</h2>
+          <p>
+            Bạn đặt số phút cho từng việc: nghỉ mắt, đứng dậy, uống nước. Con vật hiện bong bóng nhắc, và nhảy lên gọi nếu
+            bạn lờ nó đi quá lâu.
+          </p>
+          <p>
+            Bấm vào nó để bắt đầu một phiên tập trung, ghi chú nhanh, hẹn giờ cho việc cần làm hoặc đếm ngược tới một ngày.
+          </p>
+        </div>
+        <img src="hinh/bang.png" width="372" height="530" alt="Bảng của Petar với phiên tập trung và danh sách việc" />
+      </section>
+
+      <section class="feature">
+        <div>
+          <h2>Mười con, mỗi con một giọng</h2>
+          <p>
+            Chọn một con, đặt tên, đổi màu lông và kéo thanh cỡ từ 32 tới 320 px. Nó lớn dần theo số giờ bạn tập trung, từ con
+            non tới trưởng thành, rồi được đeo khăn, kính và mũ.
+          </p>
+        </div>
+        <img src="hinh/nhan-vat.png" width="372" height="530" alt="Màn chọn nhân vật, có đủ mười con" />
+      </section>
+
+      <section class="play">
+        <h2>Chơi với con trỏ chuột</h2>
+        <dl>
+          <div>
+            <dt>Lắc chuột gần nó</dt>
+            <dd>Nó đuổi theo và nhảy lên vồ.</dd>
+          </div>
+          <div>
+            <dt>Rê chuột trên lưng</dt>
+            <dd>Nó lim dim, bay tim.</dd>
+          </div>
+          <div>
+            <dt>Kéo lên rồi thả</dt>
+            <dd>Nó rơi xuống taskbar và khuỵu chân.</dd>
+          </div>
+          <div>
+            <dt>Đưa chuột tới thật nhanh</dt>
+            <dd>Nó giật mình bỏ chạy.</dd>
+          </div>
+        </dl>
+        <p>Nó không bao giờ di chuyển con trỏ của bạn, và ngồi gõ laptop cùng bạn trong phiên tập trung.</p>
+      </section>
+
+      <section id="cai" class="install">
+        <h2>Cài trong một phút</h2>
+        <p>
+          Petar chưa có chữ ký số, thứ phải trả phí hằng năm, nên Windows chưa nhận ra nó. Bạn sẽ gặp bảng màu xanh này khi mở
+          file vừa tải.
+        </p>
+        <ol>
+          <li>
+            <p>Bấm dòng chữ <strong>More info</strong>.</p>
+            <div class="smartscreen" role="img" aria-label="Bảng Windows protected your PC, mũi tên chỉ vào chữ More info">
+              <b>Windows protected your PC</b>
+              <span>Microsoft Defender SmartScreen prevented an unrecognized app from starting.</span>
+              <u class="target">More info</u>
+              <span class="buttons"><i>Don't run</i></span>
+            </div>
+          </li>
+          <li>
+            <p>Bấm nút <strong>Run anyway</strong>.</p>
+            <div class="smartscreen" role="img" aria-label="Bảng đã mở rộng, mũi tên chỉ vào nút Run anyway">
+              <b>Windows protected your PC</b>
+              <span>App: Petar-setup.exe<br />Publisher: Unknown publisher</span>
+              <span class="buttons"><i class="target">Run anyway</i><i>Don't run</i></span>
+            </div>
+          </li>
+        </ol>
+        <p>
+          Chỉ bấm qua khi bạn tải từ trang này. Nếu máy bật <strong>Smart App Control</strong> thì Windows chặn hẳn, và Petar
+          chưa cài được trên máy đó.
+        </p>
+      </section>
+
+      <section class="facts">
+        <div>
+          <h2>Tự cập nhật</h2>
+          <p>Petar tự tải bản mới và cài lúc bạn rời máy. Phiên tập trung đang chạy không bị ngắt.</p>
+        </div>
+        <div>
+          <h2>Dữ liệu ở máy bạn</h2>
+          <p>
+            Ghi chú, việc và số giờ nằm trong <code>%APPDATA%\local.desktop-pet</code>. App chỉ hỏi GitHub xem có bản mới
+            không, và không gửi những thứ đó đi đâu.
+          </p>
+        </div>
+        <div>
+          <h2>Gỡ dễ dàng</h2>
+          <p>Mở Cài đặt của Windows, vào Ứng dụng, chọn Petar rồi Gỡ cài đặt. Bạn được chọn giữ hay xóa dữ liệu.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <details>
+        <summary>Nguồn âm thanh và phông chữ</summary>
+        <p>Các đoạn thu được trích ngắn, lọc tần số và cân âm lượng.</p>
+        <ul>
+          <li>
+            Thỏ: <a href="https://freesound.org/people/quetzalcontla/sounds/348513/">Rabbit 1</a>, quetzalcontla,
+            <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+          </li>
+          <li>
+            Gấu trúc: <a href="https://doi.org/10.1371/journal.pone.0225772.s001">S1 Audio, Male bleat</a>, © 2019 Charlton,
+            Owen, Zhou, Zhang và Swaisgood, PLOS ONE, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+          </li>
+          <li>
+            Tám con còn lại dùng bản thu <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a> trên Freesound:
+            <a href="https://freesound.org/people/peridactyloptrix/sounds/214759/">peridactyloptrix</a>,
+            <a href="https://freesound.org/people/Glitchedtones/sounds/372524/">Glitchedtones</a>,
+            <a href="https://freesound.org/people/Luke100000/sounds/476918/">Luke100000</a>,
+            <a href="https://freesound.org/people/kessir/sounds/372075/">kessir</a>,
+            <a href="https://freesound.org/people/dreamstobecome/sounds/535318/">dreamstobecome</a>,
+            <a href="https://freesound.org/people/Keskaowl/sounds/646955/">Keskaowl</a>,
+            <a href="https://freesound.org/people/JarredGibb/sounds/233172/">JarredGibb</a>,
+            <a href="https://freesound.org/people/patchytherat/sounds/534269/">patchytherat</a>
+          </li>
+          <li>Phông chữ: Baloo 2 và Be Vietnam Pro, giấy phép SIL OFL 1.1</li>
+        </ul>
+      </details>
+      <p><a href="https://github.com/hoangtrieuVN39/petar/releases">Các bản đã ra</a> · <a href="https://github.com/hoangtrieuVN39/petar/issues">Báo lỗi</a></p>
+    </footer>
+    <script src="trang.js"></script>
+  </body>
+</html>
