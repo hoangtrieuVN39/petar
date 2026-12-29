@@ -199,6 +199,7 @@ main {
 }
 
 .feature p,
+.flock > p,
 .play > p,
 .install > p {
   max-width: 58ch;
@@ -208,6 +209,16 @@ main {
 .feature img {
   width: 100%;
   height: auto;
+}
+
+/* Không phóng hay thu ảnh, để pixel luôn nét; màn hẹp thì thấy phần bên trái. */
+.flock img {
+  display: block;
+  width: 100%;
+  height: 170px;
+  margin-top: 28px;
+  object-fit: cover;
+  object-position: left bottom;
 }
 
 .play dl {

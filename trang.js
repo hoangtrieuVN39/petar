@@ -19,6 +19,13 @@ const ACTS = {
   purr: Array(2).fill(500),
   jump: Array(4).fill(125),
 };
+/** Ba mèo bay có nhịp riêng, giống trong app. */
+const FLIGHT_ACTS = {
+  'meo-bong-xanh': { sit: [180, 100, 80, 80, 260, 100, 100, 100], walk: [180, 100, 160, 260, 100, 200] },
+  'meo-chan-xanh': { sit: [1020, 100, 220, 100, 100, 100, 260, 100], walk: [1020, 100, 320, 100, 100, 360] },
+  'meo-sen-may-man': { sit: [460, 100, 260, 100, 620, 100, 260, 100], walk: [460, 100, 360, 620, 100, 360] },
+};
+const durationsOf = (id) => FLIGHT_ACTS[id]?.[act] ?? ACTS[act];
 
 const list = document.querySelector('.pets');
 const stillMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -40,8 +47,8 @@ function frameAt(durations, elapsed) {
 }
 
 function draw(now) {
-  for (const { sprite, offset } of sprites) {
-    const frame = stillMotion.matches ? 0 : frameAt(ACTS[act], now + offset);
+  for (const { id, sprite, offset } of sprites) {
+    const frame = stillMotion.matches ? 0 : frameAt(durationsOf(id), now + offset);
     const x = `calc(var(--cell) * ${-frame})`;
     if (sprite.style.backgroundPositionX !== x) sprite.style.backgroundPositionX = x;
   }
